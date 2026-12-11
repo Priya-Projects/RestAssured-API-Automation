@@ -3,7 +3,7 @@
 <suite name="APITesting">
   <test thread-count="5" name="Regression">
     <classes>
-      <class name="com.RestCRUD.RestCRUDOperations"/>
+      <class name="com.RestCRUD.RestCRUDTest"/>
     </classes>
   </test> <!-- Regression -->
 </suite> <!-- APITesting -->
